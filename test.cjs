@@ -5,3 +5,12 @@ assert.equal(build('Cat','cm','24','32'),'https://tools.darkpawpet.com/cat-colla
 assert(build('Cat','cm','','32').endsWith('unit=cm&chest=32'));
 for(const n of ['','0','-2','abc','301'])assert.throws(()=>build('Dog','cm',n,''));
 console.log('Conversion, invalid inputs and three chart handoffs passed.');
+assert.equal(build('Dog','cm','34','50','harness'),'https://tools.darkpawpet.com/dog-harness-size-calculator.html?unit=cm&neck=34&chest=50');
+assert.equal(build('Dog','in','','20','harness'),'https://tools.darkpawpet.com/dog-harness-size-calculator.html?unit=in&chest=20');
+assert.throws(()=>build('Dog','cm','34','','harness'));
+assert.throws(()=>build('Dog','in','34','120','harness'));
+assert.equal(build('Dog','cm','34','invalid'),'https://tools.darkpawpet.com/?unit=cm&measure=34');
+const {matchesBreed}=require('./fit.js');
+assert(matchesBreed('Dachshund Doxie Wiener Miniature Dachshund','mini dachshund'));
+assert(matchesBreed('Yorkshire Terrier Yorkie','yorkie'));
+assert(!matchesBreed('Dachshund Doxie Wiener','golden'));

@@ -3,11 +3,11 @@ Dog and cat breed profiles, measurement tips, and collar and harness fit guides 
 
 ## Breed directory
 
-Search 6 dog and 4 cat profiles by breed or nickname. Convert inches and centimeters, then open the existing DarkPawPet size charts with real measurements. Breed profiles do not assign a size. Dog harness measurements are entered directly in the harness tool.
+Search 7 dog and 5 cat profiles by breed or nickname. Convert inches and centimeters and choose collar or harness sizing, then open the matching DarkPawPet calculator with real measurements already entered. Breed profiles do not assign a size. Dog harness sizing requires chest girth and accepts neck girth when available.
 
 ## Run locally
 
-From the repository root, run `python3 -m http.server 8080` and open http://localhost:8080/. Run `node test.cjs` to check conversions, chart URLs and invalid measurements. No installation or API key is required. The hero photograph is served by the DarkPawPet Shopify CDN.
+From the repository root, run `python3 -m http.server 8080` and open http://localhost:8080/. Run `node test.cjs` to check conversions, chart URLs and invalid measurements. No installation or API key is required. To test cross-site integration, place all three public tool repositories in the same parent folder and run `python test_network.py` with Python Playwright and Chromium installed (set `CHROMIUM` to the browser executable if needed). The hero photograph is served by the DarkPawPet Shopify CDN.
 
 ## Publishing
 
