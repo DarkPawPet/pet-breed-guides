@@ -3,7 +3,7 @@ Dog and cat breed profiles, measurement tips, and collar and harness fit guides 
 
 ## Breed directory
 
-Search 7 dog and 5 cat profiles by breed or nickname. Convert inches and centimeters and choose collar or harness sizing, then open the matching DarkPawPet calculator with real measurements already entered. Breed profiles do not assign a size. Dog harness sizing requires chest girth and accepts neck girth when available.
+Search 11 dog and 9 cat profiles by breed or nickname. Convert inches and centimeters and choose collar or harness sizing, then open the matching DarkPawPet calculator with real measurements already entered. Breed profiles do not assign a size. Dog harness sizing requires chest girth and accepts neck girth when available.
 
 ## Run locally
 
@@ -17,3 +17,7 @@ Static HTML with relative asset links. The planned canonical host is `breeds.dar
 
 The transparent DarkPawPet icon and favicon are shared with [DarkPawPet Tools](https://tools.darkpawpet.com/). Keep the logo files alongside index.html.
 
+
+## Long-tail phase 1 (2027-01-02)
+
+20 single-breed profiles, not separate near-duplicate pages for every keyword. Eight new guides use AKC/CFA breed sources and individual measuring guidance; existing Yorkie and Devon Rex pages receive fuller sizing answers. Previous 12 URLs are retained. Search Console sitemap was previously submitted; verify publication and monitor coverage, search queries, clicks and downstream product visits before expanding. Keyword volume has not been established. No Shopify, checkout, DNS, other site, shared script or CSS changes.
